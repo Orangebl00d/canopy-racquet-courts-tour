@@ -355,3 +355,5 @@ dd{font-weight:600}
   #planList{margin-bottom:0}
   #planList button{padding:7px 0}
 }
+
+.live #link{visibility:hidden}

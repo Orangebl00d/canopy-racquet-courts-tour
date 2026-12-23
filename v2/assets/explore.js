@@ -173,7 +173,7 @@
       }
     }, {once:true});
 
-    watchdog = setTimeout(fail, 45000);
+    watchdog = setTimeout(fail, 90000);
     iframe.srcdoc = shell;
     host.append(iframe);
     return {goto, reset, move, destroy};

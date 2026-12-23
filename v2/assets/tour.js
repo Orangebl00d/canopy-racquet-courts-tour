@@ -121,7 +121,7 @@
       try {history.replaceState(null,'','#'+hash);} catch {}
     }
   }
-  function changeSplit(n){
+  function changeSplit(n,writeURL=true){
     percent = Math.max(0,Math.min(n,100));
     $('split').value = percent;
     $('split').setAttribute('aria-valuetext',percent+'% chain link, '+(100-percent)+'% PICKLEGLASS');
@@ -135,7 +135,7 @@
       text('heading',scenes[current].name+' · '+(percent===100?'Chain link':percent===0?'PICKLEGLASS':'Sightlines'));
       text('summary','Drag across the view to compare the two enclosures.');
     }
-    updateURL();
+    if(writeURL) updateURL();
   }
   function render(){
     const s = scenes[current];
@@ -199,7 +199,8 @@
   }
   on('compare',()=>setCompare(true));
   on('finish',()=>{setCompare(false);$('compare').focus()});
-  $('split').addEventListener('input',e=>{pause();changeSplit(+e.target.value)});
+  $('split').addEventListener('input',e=>{pause();changeSplit(+e.target.value,false)});
+  $('split').addEventListener('change',updateURL);
   all('[data-split]').forEach(node=>node.addEventListener('click',()=>{pause();changeSplit(+node.dataset.split)}));
   on('prev',()=>step(-1));
   on('next',()=>step(1));
@@ -334,6 +335,7 @@
   });
   on('link',async()=>{
     pause();
+    updateURL();
     try {await navigator.clipboard.writeText(location.href);message('View link copied')}
     catch {message('Copy the link from your address bar.')}
   });
