@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#102923">
+  <meta name="description" content="Explore the proposed tennis, covered pickleball and padel courts at Old Palm Golf Club in Palm Beach Gardens, Florida.">
+  <link rel="icon" href="data:,">
+  <title>Old Palm Golf Club | Racquet courts by PICKLETILE</title>
+  <link rel="stylesheet" href="assets/tour.css">
+  <script>window.asset = path => path.startsWith('data/') || path === 'assets/walk.js'
+    ? new URL('../' + path, location.href).href : path</script>
+  <script defer src="assets/explore.js"></script>
+  <script defer src="assets/tour.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m2.5 5 6-2.5 7 2.5 6-2.5V19l-6 2.5-7-2.5-6 2.5zM8.5 2.5V19m7-14v16.5"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 1.9 9 5.2v9.8l-9 5.2-9-5.2V7.1zM3.4 7.2 12 12l8.6-4.8M12 12v10"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="1.75" y="4" width="20.5" height="16" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6m12-6v6h-6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><path d="M12 2v20M8 5H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h4M16 5h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-4M5 8v8M8 8v8"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19.5 12h-15m6.5-7-7 7 7 7"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M4.5 12h15M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.8 4.8c0-.9.8-1.3 1.5-.9L20 11.1a1 1 0 0 1 0 1.8L8.3 20.1c-.7.4-1.5 0-1.5-.9z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h3v14H6zm9 0h3v14h-3z"/></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><path d="m7 8-4 4 4 4m10-8 4 4-4 4M12 5v14"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 16v4h18v-4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-section" viewBox="0 0 24 24"><path d="M2 7.5 12 4l10 3.5M3 8v12m18-12v12M3 8h18M1 20h22M3 16h18m-9 0v4"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 5v6h6M3 11a9 9 0 1 1 2 7"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6M11 6l2-2a5 5 0 0 1 7 7l-3 3M7 10l-3 3a5 5 0 0 0 7 7l2-2"/></symbol>
+  </svg>
+  <main id="tour">
+    <header>
+      <div class="identity"><img id="logo" alt="PICKLETILE"><span class="overline">Racquet courts</span></div>
+      <nav aria-label="Explore the project" class="actions">
+        <button id="plan" class="action"><svg><use href="#i-map"/></svg>Site plan</button>
+        <button id="walk" class="action"><svg><use href="#i-box"/></svg><span>3D walk</span></button>
+        <button id="film" class="action"><svg><use href="#i-film"/></svg>Film</button>
+        <button id="expand" class="icon" title="View full rendering" aria-label="View full rendering"><svg><use href="#i-expand"/></svg></button>
+      </nav>
+    </header>
+    <div id="scene">
+      <div id="photographs"></div>
+      <div id="model" hidden></div>
+      <div id="curtain"></div>
+      <div id="locations" role="group" aria-label="Visit a court"></div>
+      <div id="reveal" hidden>
+        <div id="sliderLine"><span><svg><use href="#i-split"/></svg></span></div>
+        <input type="range" min="0" max="100" value="50" id="split" aria-label="Amount of chain link visible">
+        <div class="compareLabels"><button data-split="100">Chain link + windscreen</button><button data-split="0">PICKLEGLASS™</button></div>
+      </div>
+      <div id="walkControls" hidden>
+        <div class="modelTools"><button id="reset" class="action"><svg><use href="#i-reset"/></svg>Reset view</button>
+          <button class="action" id="material">Show chain link</button></div>
+        <div id="movement"><button data-move="w" aria-label="Walk forward">↑</button><button data-move="a" aria-label="Move left">←</button><button data-move="s" aria-label="Walk backward">↓</button><button data-move="d" aria-label="Move right">→</button></div>
+      </div>
+      <button id="shrink" class="icon" aria-label="Return to tour" hidden><svg><use href="#i-close"/></svg></button>
+      <div id="notice" role="status" hidden></div>
+    </div>
+    <div id="narrative">
+      <section id="story" aria-live="polite" aria-atomic="true">
+        <div class="overline" id="kicker"></div>
+        <h1 id="heading"></h1>
+        <p id="summary"></p>
+      </section>
+      <div id="responses">
+        <button id="section" class="action secondary" hidden><svg><use href="#i-section"/></svg>Canopy section</button>
+        <button id="compare" class="primary"><svg><use href="#i-compare"/></svg><span>Compare enclosures</span></button>
+        <div id="comparing" hidden>
+          <div class="chooser" role="group" aria-label="Choose enclosure">
+            <button data-split="100">Chain link</button>
+            <button data-split="50"><svg><use href="#i-split"/></svg>Split</button>
+            <button data-split="0">Glass</button>
+          </div>
+          <button id="finish" class="icon" title="Exit comparison" aria-label="Exit comparison"><svg><use href="#i-close"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div id="rail">
+        <button id="play" title="Play tour"><span class="round"><svg><use href="#i-play"/></svg></span><span id="playLabel">Play tour</span></button>
+        <nav id="stops" aria-label="Tour views"></nav>
+        <div id="arrows">
+          <button id="prev" class="icon" aria-label="Previous view"><svg><use href="#i-left"/></svg></button>
+          <span id="counter"><span id="number">01</span><span class="slash">/</span>06</span>
+          <button id="next" class="icon" aria-label="Next view"><svg><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <div id="credits"><span>Concept rendering <b>·</b> Imagery: Esri, Maxar, Earthstar Geographics</span><button id="link"><svg><use href="#i-link"/></svg>Copy view link</button></div>
+    </footer>
+  </main>
+  <dialog id="plans" aria-labelledby="planHeading">
+    <div class="panelTop">
+      <div class="mode" role="group" aria-label="Drawings"><button id="layoutTab">Site plan</button><button id="sectionTab">Canopy section</button></div>
+      <button class="icon close" aria-label="Close drawings"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="panelContent">
+      <div id="drawing">
+        <div id="map"><img id="planImg" alt="Two tennis courts to the north, padel at the southwest and covered pickleball at the southeast."><span class="north">N</span></div>
+        <img id="elevation" alt="Canopy concept, 60 feet across with 24 foot eaves and a 30 foot peak above two pickleball courts." hidden>
+      </div>
+      <section class="spec">
+        <div class="overline">Old Palm Golf Club</div>
+        <h2 id="planHeading"></h2>
+        <p id="planIntro"></p>
+        <div id="planList"></div>
+        <div id="dimensions" hidden>
+          <dl><div><dt>Footprint</dt><dd>60 × 60 ft</dd></div><div><dt>Eave</dt><dd>24 ft</dd></div><div><dt>Peak</dt><dd>30 ft</dd></div><div><dt>Enclosure</dt><dd>8 ft</dd></div><div><dt>Divider</dt><dd>4 ft</dd></div></dl>
+          <button id="enter" class="primary">Step under the canopy <svg><use href="#i-right"/></svg></button>
+        </div>
+      </section>
+    </div>
+    <div class="panelFoot">Palm Beach Gardens, Florida <span>Concept design only</span></div>
+  </dialog>
+  <dialog id="media" aria-label="Project film">
+    <div class="panelTop">
+      <div class="mode" role="group" aria-label="Media format"><button id="movie">Film</button><button id="gif">GIF</button></div>
+      <button class="icon close" aria-label="Close film"><svg><use href="#i-close"/></svg></button>
+    </div>
+    <div class="screen"><video id="video" controls playsinline preload="none"></video><img id="clip" alt="Short animated tour of Old Palm" hidden></div>
+    <div class="panelFoot"><span>Old Palm Golf Club</span><a id="save"><svg><use href="#i-download"/></svg><span>Download film</span></a></div>
+  </dialog>
+  <noscript>Enable JavaScript to view this interactive tour.</noscript>
+</body>
+</html>

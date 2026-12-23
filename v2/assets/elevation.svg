@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="640" viewBox="0 0 460 320" role="img" aria-labelledby="heading description">
+  <title id="heading">Old Palm pickleball canopy section</title>
+  <desc id="description">Two courts span 60 feet together. The eaves are 24 feet high and each canopy bay peaks at 30 feet. The enclosure is 8 feet high with a 4 foot divider between courts.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#9ab8b4" stop-opacity="0"/>
+      <stop offset="1" stop-color="#bbd1c7" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="cloth" x1=".32" y1="0" x2=".54" y2="1">
+      <stop stop-color="#fffef8"/>
+      <stop offset=".55" stop-color="#ebe7d9"/>
+      <stop offset="1" stop-color="#d6d0bb"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#709ba3" stop-opacity=".68"/>
+      <stop offset=".63" stop-color="#c1dadb" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#84adb9" stop-opacity=".63"/>
+    </linearGradient>
+    <pattern id="mesh" patternUnits="userSpaceOnUse" width="2.2" height="2.2">
+      <path d="M0 2.2V0H2.2" fill="none" stroke="#193a32" stroke-width=".85"/>
+    </pattern>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path d="M0 4L4 0" stroke="#ac9866" stroke-width=".55"/>
+    </pattern>
+    <g id="palm">
+      <path d="M-2 0Q-4-31 0-66Q-2-40 1 0Z"/>
+      <path d="M0-65Q6-80 21-77Q10-76 0-65Q11-75 25-64Q11-69 0-65Q13-66 17-49Q9-62 0-65Q9-58 4-45Q5-56 0-65Q-9-57-9-47Q-13-60 0-65Q-11-65-23-55Q-18-69 0-65Q-12-72-26-67Q-19-78 0-65Q-2-75-14-80Q-2-79 0-65Z"/>
+    </g>
+    <g id="hedge">
+      <path d="M0 0Q-4-13 11-12Q23-28 36-13Q49-18 52-9Q66-11 68 0Z"/>
+      <path d="M2 0Q5-27 31-26Q39-37 62-21Q73-13 69 0Z" opacity=".48"/>
+    </g>
+    <g id="bay">
+      <!-- 5.5 SVG units per foot, section perpendicular to the playing axes. -->
+      <path d="M0 87L82.5 54L165 87Z" fill="url(#cloth)" stroke="#556a60" stroke-width="1.2"/>
+      <path d="M0 87Q43 74 82.5 54L0 87ZM82.5 54Q121 75 165 87Z" fill="#c6bda5"/>
+      <path d="M0 87L82.5 54L165 87M0 87H165" stroke="#153c35" fill="none" stroke-width="1.8"/>
+      <path d="M0 89L165 89M0 110L22 88M143 88L165 110" stroke="#244841" stroke-width="1.7" fill="none"/>
+      <rect y="175" width="165" height="44" fill="url(#glass)"/>
+      <path d="M41 175H49L25 219H17ZM55 175H59L35 219H31ZM134 175H151L127 219H110Z" fill="#fff" opacity=".38"/>
+      <path d="M0 175H165M27.5 175V219M55 175V219M82.5 175V219M110 175V219M137.5 175V219" stroke="#375751" fill="none" stroke-width="1" opacity=".78"/>
+      <path d="M0 175H165" stroke="#26483f" stroke-width="1.5"/>
+      <path d="M0 218H165" stroke="#669274" stroke-width="3"/>
+      <path d="M27.5 218H137.5" stroke="#325979" stroke-width="3"/>
+      <path d="M23 200Q82.5 202 142 200V217H23Z" fill="#28443c" opacity=".2"/>
+      <path d="M23 200Q82.5 202 142 200V217H23Z" fill="url(#mesh)"/>
+      <path d="M23 200Q82.5 202 142 200" stroke="#fffdf5" fill="none" stroke-width="2.1"/>
+      <path d="M23 198V218M142 198V218" stroke="#182e28" stroke-width="2.7"/>
+    </g>
+    <path id="slash" d="M-3.8 3.8L3.8-3.8" stroke="#876f39" stroke-width="1.55"/>
+  </defs>
+  <rect x="65" y="34" width="330" height="185" fill="url(#sky)"/>
+  <g fill="#78937e" opacity=".48">
+    <use xlink:href="#palm" transform="translate(95 203) scale(.93)"/>
+    <use xlink:href="#palm" transform="translate(118 199) scale(-.66 .66)"/>
+    <use xlink:href="#palm" transform="translate(285 197) scale(.62)"/>
+    <use xlink:href="#palm" transform="translate(314 200) scale(-.85 .85)"/>
+    <use xlink:href="#palm" transform="translate(344 204) scale(1.18)"/>
+    <use xlink:href="#hedge" transform="translate(64 204) scale(.9 1.16)"/>
+    <use xlink:href="#hedge" transform="translate(124 204) scale(.9 .9)"/>
+    <use xlink:href="#hedge" transform="translate(182 204) scale(.88 1.27)"/>
+    <use xlink:href="#hedge" transform="translate(242 204) scale(1.1 .91)"/>
+    <use xlink:href="#hedge" transform="translate(316 204) scale(1.14 1.34)"/>
+  </g>
+  <rect x="51" y="219" width="358" height="9" fill="url(#hatch)"/>
+  <use xlink:href="#bay" x="65"/>
+  <use xlink:href="#bay" x="230"/>
+  <path d="M65 87V219M395 87V219" fill="none" stroke="#172e28" stroke-width="3.4"/>
+  <path d="M230 87V219" stroke="#4b645a" stroke-width="2.6"/>
+  <path d="M230 197V219" stroke="#31556a" stroke-width="5"/>
+  <path d="M226 197H234" stroke="#182e28" stroke-width="2"/>
+  <path d="M61 218H69M391 218H399M226 218H234" stroke="#172e28" stroke-width="2.2"/>
+  <path d="M47 219H413" stroke="#182e28" stroke-width="1.5"/>
+  <g stroke="#917e56" stroke-width=".9" fill="none">
+    <path d="M147.5 54H23M56 219H23M398 87H437M409 219H437M65 232V273M395 232V273" stroke-opacity=".7"/>
+    <path d="M29 54V119M29 154V219M431 87V137M431 170V219M65 266H202M258 266H395"/>
+    <use xlink:href="#slash" x="29" y="54"/><use xlink:href="#slash" x="29" y="219"/>
+    <use xlink:href="#slash" x="431" y="87"/><use xlink:href="#slash" x="431" y="219"/>
+    <use xlink:href="#slash" x="65" y="266"/><use xlink:href="#slash" x="395" y="266"/>
+  </g>
+  <g font-family="Helvetica Neue,Helvetica,Arial,sans-serif" fill="#173933" text-anchor="middle">
+    <g font-weight="600" font-size="17">
+      <text x="29" y="136">30 ft</text><text x="431" y="152">24 ft</text><text x="230" y="272">60 ft</text>
+    </g>
+    <g font-size="12.5" letter-spacing=".4">
+      <text x="29" y="150">Peak</text><text x="431" y="166">Eave</text>
+    </g>
+  </g>
+</svg>
