@@ -357,3 +357,6 @@ dd{font-weight:600}
 }
 
 .live #link{visibility:hidden}
+
+.dragSurface{position:absolute;inset:0;cursor:ew-resize;touch-action:none;user-select:none;-webkit-user-select:none}
+#split{pointer-events:none}

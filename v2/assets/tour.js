@@ -201,6 +201,35 @@
   on('finish',()=>{setCompare(false);$('compare').focus()});
   $('split').addEventListener('input',e=>{pause();changeSplit(+e.target.value,false)});
   $('split').addEventListener('change',updateURL);
+  // The entire photo is a drag surface. Keep the native range for keyboards.
+  const surface = document.createElement('div');
+  surface.className = 'dragSurface';
+  surface.setAttribute('aria-hidden','true');
+  $('split').after(surface);
+  let dragging = null;
+  function drag(e){
+    if(dragging!==e.pointerId) return;
+    const bounds=surface.getBoundingClientRect();
+    changeSplit(Math.round(100*(e.clientX-bounds.left)/bounds.width),false);
+  }
+  surface.addEventListener('pointerdown',e=>{
+    if(!e.isPrimary || e.button!==0) return;
+    e.preventDefault();
+    pause();
+    dragging=e.pointerId;
+    surface.setPointerCapture(dragging);
+    drag(e);
+  });
+  surface.addEventListener('pointermove',drag);
+  surface.addEventListener('pointerup',e=>{
+    if(dragging!==e.pointerId) return;
+    drag(e);
+    dragging=null;
+    updateURL();
+  });
+  surface.addEventListener('lostpointercapture',e=>{
+    if(dragging===e.pointerId){dragging=null;updateURL()}
+  });
   all('[data-split]').forEach(node=>node.addEventListener('click',()=>{pause();changeSplit(+node.dataset.split)}));
   on('prev',()=>step(-1));
   on('next',()=>step(1));
